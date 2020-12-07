@@ -32,7 +32,7 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 ### error on missing property
 
-When the last property does not exist, low-level method `resolvePath` sets `missing` flag in the descriptor it returns.
+When the last property does not exist, low-level method [resolvePath] sets `missing` flag in the descriptor it returns.
 
 Function [resolveIfExists] is essentially an example to show you the approach:
 
@@ -64,3 +64,4 @@ try {
 ```
 
 [resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-value.ts#L58
+[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-path.ts#L13
