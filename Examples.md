@@ -56,6 +56,9 @@ const obj = {
     first: {}
 };
 
-resolveIfExists(obj, 'first.second');
-//=> throws Error: Property "second" doesn't exist.
+try {
+        const value = resolveIfExists(obj, 'first.second');
+} catch(e) {
+    // e = Error: Property "second" doesn't exist.
+}
 ```
