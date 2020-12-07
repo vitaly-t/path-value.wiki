@@ -32,3 +32,30 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 ### error on missing property
 
+When the last property does not exist, low-level method `resolvePath` sets `missing` flag in the descriptor it returns.
+
+Function `resolveIfExists` is essentially an example to show you the approach:
+
+```ts
+export function resolveIfExists(this: any, target: any, path: string | string[]): any {
+    const res = resolvePath.call(this, target, path);
+    if (res.missing) {
+        const lastName = JSON.stringify(res.chain[res.chain.length - 1]);
+        throw new Error(`Property ${lastName} doesn't exist.`);
+    }
+    return validateResult(res);
+}
+```
+
+But you can use it in your own code, if you want:
+
+```ts
+import {resolveIfExists} from 'path-value';
+
+const obj = {
+    first: {}
+};
+
+resolveIfExists(obj, 'first.second');
+//=> throws Error: Property "second" doesn't exist.
+```
