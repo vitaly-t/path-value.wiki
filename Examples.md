@@ -41,11 +41,12 @@ Function [resolveIfExists] is essentially an example to show you the approach:
 ```ts
 export function resolveIfExists(this: any, target: any, path: string | string[]): any {
     const res = resolvePath.call(this, target, path);
+    validateResult(res);
     if (res.missing) {
         const lastName = JSON.stringify(res.chain[res.chain.length - 1]);
         throw new Error(`Property ${lastName} doesn't exist.`);
     }
-    return validateResult(res);
+    return res.value;
 }
 ```
 
