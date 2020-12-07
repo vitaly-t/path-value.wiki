@@ -34,7 +34,7 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 When the last property does not exist, low-level method `resolvePath` sets `missing` flag in the descriptor it returns.
 
-Function `resolveIfExists` is essentially an example to show you the approach:
+Function [resolveIfExists] is essentially an example to show you the approach:
 
 ```ts
 export function resolveIfExists(this: any, target: any, path: string | string[]): any {
@@ -62,3 +62,5 @@ try {
     // e = Error: Property "second" doesn't exist.
 }
 ```
+
+[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-value.ts#L58
