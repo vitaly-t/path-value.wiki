@@ -47,7 +47,7 @@ export function resolveIfExists(this: any, target: any, path: string | string[])
 }
 ```
 
-But you can use it in your own code, if you want:
+You can either implement it your own way, or just use the existing function:
 
 ```ts
 import {resolveIfExists} from 'path-value';
