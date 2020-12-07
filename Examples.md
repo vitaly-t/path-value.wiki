@@ -41,8 +41,8 @@ Function [resolveIfExists] is essentially an example to show you the approach:
 ```ts
 export function resolveIfExists(this: any, target: any, path: string | string[]): any {
     const res = resolvePath.call(this, target, path);
-    validateResult(res);
-    if (res.missing) {
+    validatePathResult(res);
+    if (!res.exists) {
         const lastName = JSON.stringify(res.chain[res.chain.length - 1]);
         throw new Error(`Property ${lastName} doesn't exist.`);
     }
@@ -66,5 +66,5 @@ try {
 }
 ```
 
-[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-value.ts#L60
+[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-exists.ts#L17
 [resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-path.ts#L13
