@@ -1,3 +1,5 @@
+Examples for a few interesting special cases.
+
 ### access array elements
 
 Array elements can be accessed via properties-indexes:
