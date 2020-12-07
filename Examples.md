@@ -9,5 +9,5 @@ const obj = {
 
 resolveValue(obj, 'data.0'); //=> 'first'
 
-resolveValue(obj, 'data.0'); //=> 'first'
+resolveValue(obj, 'data.1'); //=> 'second'
 ```
