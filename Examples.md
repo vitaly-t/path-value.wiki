@@ -34,7 +34,7 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 ### error on missing property
 
-When the last property does not exist, low-level method [resolvePath] sets `missing` flag in the descriptor it returns.
+When the last property does not exist, low-level function [resolvePath] sets `missing` flag in the returned descriptor.
 
 Function [resolveIfExists] is essentially an example to show you the approach:
 
