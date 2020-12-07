@@ -16,7 +16,7 @@ resolveValue(obj, 'data.1'); //=> 'second'
 
 ### property with dot in the name
 
-To resolve a property that has a dot in its name, path has to be an array of properties:
+To resolve a property that has a dot in its name, `path` has to be an array of properties:
 
 ```ts
 import {resolveValue} from 'path-value';
