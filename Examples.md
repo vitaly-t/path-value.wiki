@@ -36,7 +36,7 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 When the last property does not exist, low-level function [resolvePath] sets `exists: false` flag in the returned descriptor.
 
-Function [resolveIfExists] is essentially an example to show you the approach:
+Function [resolveIfExists] is essentially an example to show you how flag `exists` can be used:
 
 ```ts
 export function resolveIfExists(this: any, target: any, path: string | string[]): any {
