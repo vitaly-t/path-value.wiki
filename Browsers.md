@@ -21,15 +21,14 @@ Now any HTML file that includes `path-value.js` will be able to access all types
 </head>
 <body>
     <script>
-        console.log(new cs.ConnectionString('test://localhost:123'));
-        // You also have access to cs.HostType
+        const obj = {abc: {value: 123}};
+        const value = pv.resolveValue(obj, 'abc.value');
     </script>
 </body>
 </html>
 ```
 
-P.S. You will also want to [uglify] production version of the `cs.js` file.
+P.S. You will also want to [uglify] production version of the `path-value.js` file.
 
-[main page]:https://github.com/vitaly-t/connection-string#usage
-[Browserify]:http://browserify.org/
+[Browserify]:http://browserify.org
 [uglify]:https://github.com/mishoo/UglifyJS
