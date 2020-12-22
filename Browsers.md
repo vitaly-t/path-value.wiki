@@ -7,7 +7,7 @@ Here we generate a single `path-value.js` file, with complete library, which the
 1. Create folder `generate` somewhere, and make it current.
 2. Install [Browserify], by running `npm i browserify`
 3. Install `path-value`, by running `npm i path-value`
-4. Generate file `path-value.js` file, with this command:
+4. Generate file `path-value.js`, with this command:
 
 ```shell
 node ./node_modules/browserify/bin/cmd.js ./node_modules/path-value/dist/index.js -o path-value.js -s pv
