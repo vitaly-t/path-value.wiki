@@ -1,8 +1,8 @@
 The easiest way to use this library from a browser is via TypeScript, so you can bundle it any way you want. And that's why this library doesn't ship with the browser file, to avoid bloating.
 
-If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as shown in the example below.
+If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as shown below.
 
-Below we generate a single `path-value.js` file, with the complete library, which then can be included directly into any HTML page, with everything available from `pv` namespace.
+Here we generate a single `path-value.js` file, with complete library, which then can be included directly into any HTML page, with everything available from `pv` namespace.
 
 1. Create a `generate` folder somewhere, and make it current.
 2. Install [Browserify], by running `npm i browserify`
