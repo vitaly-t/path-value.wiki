@@ -16,6 +16,8 @@ resolveValue(obj, 'data.0'); //=> 'first'
 resolveValue(obj, 'data.1'); //=> 'second'
 ```
 
+Syntax `.0` is used because JavaScript evaluates it naturally, which is very fast, while parsing `[0]` would bring a performance penalty.
+
 ### property with dot in the name
 
 To resolve a property that has a dot in its name, `path` has to be an array of property names:
