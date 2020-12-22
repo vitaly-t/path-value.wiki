@@ -32,7 +32,7 @@ Now any HTML file that includes `path-value.js` will be able to access everythin
 </html>
 ```
 
-P.S. You will also want to [uglify] production version of the `path-value.js` file.
+P.S. You might also want to [uglify] production version of the `path-value.js` file.
 
 [Browserify]:http://browserify.org
 [uglify]:https://github.com/mishoo/UglifyJS
