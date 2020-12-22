@@ -2,7 +2,7 @@ The easiest way to use this library from a browser is via TypeScript, so you can
 
 If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as shown in the example below.
 
-Below we generate a single `path-value.js` file, with the complete library, which then can be included directly into any HTML page, with all types available from `pv` namespace.
+Below we generate a single `path-value.js` file, with the complete library, which then can be included directly into any HTML page, with everything available from `pv` namespace.
 
 1. Create a `generate` folder somewhere, and make it current.
 2. Install [Browserify], by running `npm i browserify`
@@ -11,7 +11,7 @@ Below we generate a single `path-value.js` file, with the complete library, whic
 5. Run `node cmd.js ../../path-value/dist/index.js -o path-value.js -s pv`
 6. Copy generated `path-value.js` file into your project
 
-Now any HTML file that includes `path-value.js` will be able to access all functions via `pv` namespace:
+Now any HTML file that includes `path-value.js` will be able to access everything via `pv` namespace:
 
 ```html
 <!DOCTYPE html>
