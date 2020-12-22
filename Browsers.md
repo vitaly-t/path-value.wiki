@@ -4,7 +4,7 @@ If, however, you do need to include it manually into an HTML page, you can creat
 
 Here we generate a single `path-value.js` file, with complete library, which then can be included directly into any HTML page, with everything available from `pv` namespace.
 
-1. Create a `generate` folder somewhere, and make it current.
+1. Create folder `generate` somewhere, and make it current.
 2. Install [Browserify], by running `npm i browserify`
 3. Install `path-value`, by running `npm i path-value`
 4. Generate file `path-value.js` file, with this command:
