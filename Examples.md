@@ -16,7 +16,7 @@ resolveValue(obj, 'data.0'); //=> 'first'
 resolveValue(obj, 'data.1'); //=> 'second'
 ```
 
-Syntax `.0` is used because JavaScript evaluates it naturally, which is very fast, while parsing `[0]` would bring a performance penalty.
+JavaScript evaluates `.0` naturally, so it is very fast, while parsing `[0]` would bring a performance penalty.
 
 ### property with dot in the name
 
