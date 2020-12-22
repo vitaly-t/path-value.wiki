@@ -11,7 +11,7 @@ Below we generate a single `path-value.js` file, with the complete library, whic
 5. Run `node cmd.js ../../path-value/dist/index.js -o path-value.js -s pv`
 6. Copy generated `path-value.js` file into your project
 
-Now any HTML file that includes `path-value.js` will be able to access all types via `pv` namespace:
+Now any HTML file that includes `path-value.js` will be able to access all functions via `pv` namespace:
 
 ```html
 <!DOCTYPE html>
