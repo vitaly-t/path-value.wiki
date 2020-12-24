@@ -41,8 +41,8 @@ When the last property does not exist, low-level function [resolvePath] sets `ex
 Function [resolveIfExists] is primarily an example that shows you how flag `exists` can be used:
 
 ```ts
-export function resolveIfExists(this: any, target: any, path: string | string[]): any {
-    const res = resolvePath.call(this, target, path);
+export function resolveIfExists(this: any, target: any, path: string | string[], options?: IPathOptions): any {
+    const res = resolvePath.call(this, target, path, options);
     validatePathResult(res);
     if (!res.exists) {
         const lastName = JSON.stringify(res.chain[res.chain.length - 1]);
