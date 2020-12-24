@@ -68,5 +68,5 @@ try {
 }
 ```
 
-[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-exists.ts#L17
-[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-path.ts#L13
+[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-exists.ts#L21
+[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-path.ts#L17
