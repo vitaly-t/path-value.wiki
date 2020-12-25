@@ -18,7 +18,7 @@ resolveValue(obj, 'data.1'); //=> 'second'
 
 JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` would bring a performance penalty.
 
-And when using `path` as array, indexes can be numbers (not just strings):
+And when using `path` as array, indexes can also be numbers (not just strings):
 
 ```js
 resolveValue(obj, ['data', 0]); //=> 'first'
