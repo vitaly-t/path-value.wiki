@@ -18,6 +18,13 @@ resolveValue(obj, 'data.1'); //=> 'second'
 
 JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` would bring a performance penalty.
 
+And when using `path` as array, indexes can be numbers (not just strings):
+
+```js
+resolveValue(obj, ['data', 0]); //=> 'first'
+resolveValue(obj, ['data', 1]); //=> 'second'
+```
+
 ### property with dot in the name
 
 To resolve a property that has a dot in its name, `path` has to be an array of property names:
