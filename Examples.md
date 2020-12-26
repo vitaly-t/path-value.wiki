@@ -22,7 +22,7 @@ resolveValue(obj, ['data', '1', 'value']); //=> 'second'
 resolveValue(obj, ['data', 1, 'value']); //=> 'second'
 ```
 
-JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` brings a significant performance penalty, plus creates ambiguities as to recognizing and handling invalid inputs. This library's focus is on simplicity and high performance.
+JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` brings a significant performance penalty, plus creates ambiguities as to recognizing and handling invalid inputs. This library's focus is on simplicity and high [performance](https://github.com/vitaly-t/path-value/wiki/Performance).
 
 ### Property with dot in the name
 
