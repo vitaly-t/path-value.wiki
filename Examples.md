@@ -1,6 +1,6 @@
 Examples for a few interesting special cases.
 
-### access array elements
+### Access array elements
 
 Array elements can be accessed via properties-indexes:
 
@@ -22,7 +22,7 @@ resolveValue(obj, ['data', 1]); //=> 'second'
 
 JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` brings a significant performance penalty, plus creates ambiguities as to recognizing and handling invalid inputs. This library's focus is on simplicity and high performance.
 
-### property with dot in the name
+### Property with dot in the name
 
 To resolve a property that has a dot in its name, `path` has to be an array of property names:
 
@@ -38,7 +38,7 @@ const obj = {
 resolveValue(obj, ['data', 'first.second']); //=> 123
 ```
 
-### error on missing property
+### Error on missing property
 
 When the last property does not exist, low-level function [resolvePath] sets `exists: false` flag in the returned descriptor.
 
