@@ -47,6 +47,8 @@ When the last property does not exist, low-level function [resolvePath] sets `ex
 Function [resolveIfExists] is primarily an example that shows you how flag `exists` can be used:
 
 ```ts
+import {IPathOptions, PathInput, resolvePath, validatePathResult} from 'path-value';
+
 export function resolveIfExists(this: any, target: any, path: PathInput, options?: IPathOptions): any {
     const res = resolvePath.call(this, target, path, options);
     validatePathResult(res);
