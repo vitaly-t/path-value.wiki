@@ -1,6 +1,6 @@
 Examples for a few interesting special cases.
 
-### Access array elements
+### Accessing array elements
 
 Array elements can be accessed via properties-indexes:
 
