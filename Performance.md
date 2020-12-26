@@ -26,7 +26,7 @@ console.log(Date.now() - start); // 240ms (NodeJS v15)
 ```
 </details>
 
-This figure becomes 5 times better still when parameterized with an array, and not a string:
+This figure becomes 3-4 times better still when parameterized with an array, and not a string:
 
 <details>
 <summary><b>test with an array</b></summary>
