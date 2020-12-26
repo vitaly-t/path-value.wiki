@@ -22,7 +22,7 @@ for (let i = 0; i < 1000_000; i++) {
     resolvePath(obj, 'first.second.value');
 }
 
-console.log(Date.now() - start); // 240ms (under NodeJS v15)
+console.log(Date.now() - start); // 240ms (NodeJS v15)
 ```
 </details>
 
@@ -48,7 +48,7 @@ for (let i = 0; i < 1000_000; i++) {
     resolvePath(obj, ['first', 'second', 'value']);
 }
 
-console.log(Date.now() - start); // 75ms (under NodeJS v15)
+console.log(Date.now() - start); // 75ms (NodeJS v15)
 ```
 </details>
 
