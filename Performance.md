@@ -3,7 +3,7 @@ This library was written with significant focus on performance.
 Testing [resolvePath] across NodeJS v10 - v15 shows average speed of 4,000,000 resolutions per second:
 
 <details>
-<summary><b>With a custom condition - callback</b></summary>
+<summary><b>passing a string</b></summary>
 
 ```ts
 import {resolvePath} from 'path-value';
