@@ -1,7 +1,32 @@
 This library was written with significant focus on performance.
 
-Testing [resolvePath] across NodeJS v10 - v15 shows average speed of 4,000,000 resolutions per second.
-<br/>This figure becomes 5 times better still when parameterized with an array, and not a string.
+Testing [resolvePath] across NodeJS v10 - v15 shows average speed of 4,000,000 resolutions per second:
+
+<details>
+<summary><b>With a custom condition - callback</b></summary>
+
+```ts
+import {resolvePath} from 'path-value';
+
+const obj = {
+    first: {
+        second: {
+            value: 123
+        }
+    }
+};
+
+const start = Date.now();
+
+for (let i = 0; i < 1000_000; i++) {
+    resolvePath(obj, 'first.second.value');
+}
+
+console.log(Date.now() - start);
+```
+</details>
+
+This figure becomes 5 times better still when parameterized with an array, and not a string.
 
 Last tested with `path-value` v0.6.4
 
