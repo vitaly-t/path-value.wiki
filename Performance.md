@@ -49,6 +49,8 @@ for (let i = 0; i < 1000_000; i++) {
 }
 
 console.log(Date.now() - start); // 75ms (NodeJS v15)
+
+// That's about 7 times faster than with 'object-path' library.
 ```
 </details>
 
