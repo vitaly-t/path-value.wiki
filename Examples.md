@@ -38,7 +38,7 @@ const obj = {
 resolveValue(obj, ['data', 'first.second']); //=> 123
 ```
 
-### Error on missing property
+### Error on missing properties
 
 When the last property does not exist, low-level function [resolvePath] sets `exists: false` flag in the returned descriptor.
 
