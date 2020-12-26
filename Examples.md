@@ -14,9 +14,11 @@ const obj = {
 resolveValue(obj, 'data.0'); //=> 'first'
 resolveValue(obj, 'data.1'); //=> 'second'
 
-// when path is an array, you can also pass
-// indexes as numbers:
+// when path is an array, you can pass indexes as either strings or numbers:
+resolveValue(obj, ['data', '0']); //=> 'first'
 resolveValue(obj, ['data', 0]); //=> 'first'
+
+resolveValue(obj, ['data', '1']); //=> 'second'
 resolveValue(obj, ['data', 1]); //=> 'second'
 ```
 
