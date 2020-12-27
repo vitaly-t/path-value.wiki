@@ -1,38 +1,13 @@
-The easiest way to use this library from a browser is via TypeScript, so you can bundle it any way you want. And that's why this library doesn't ship with the browser file, to avoid bloating.
+This library's distribution package includes all necessary web files in `./dist/web` folder.
 
-If, however, you do need to include it manually into an HTML page, you can create such browser-compatible file yourself, using [Browserify], as shown below.
-
-Here we generate a single `path-value.js` file, with complete library, which then can be included directly into any HTML page, with everything available from `pv` namespace (which you can change).
-
-1. Create folder `generate` somewhere, and make it current.
-2. Install [Browserify], by running `npm i browserify`
-3. Install `path-value`, by running `npm i path-value`
-4. Generate file `path-value.js` with this command:
-
-```shell
-node ./node_modules/browserify/bin/cmd.js ./node_modules/path-value/dist/index.js -o path-value.js -s pv
-```
-
-5. Copy generated `path-value.js` file into your project
-
-Now any HTML file that includes `path-value.js` will be able to access everything via `pv` namespace:
+Including this library into your HTML page:
 
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <script src="./path-value.js"></script>
-</head>
-<body>
-    <script>
-        const obj = {abc: {value: 123}};
-        const value = pv.resolveValue(obj, 'abc.value');
-    </script>
-</body>
-</html>
+<script src="./node_modules/path-value/dist/web/path-value.min.js"></script>
 ```
 
-P.S. You might also want to [uglify] production version of the `path-value.js` file.
+Namespace `pathValue` will contain all the functions:
 
-[Browserify]:http://browserify.org
-[uglify]:https://github.com/mishoo/UglifyJS
+```js
+pathValue.resolveValue({value: 123}, 'value'); //=> 123
+```
