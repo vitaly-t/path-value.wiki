@@ -47,20 +47,17 @@ When the last property does not exist, low-level function [resolvePath] sets `ex
 Function [resolveIfExists] is primarily an example that shows you how flag `exists` can be used:
 
 ```ts
-import {IPathOptions, PathInput, resolvePath, validatePathResult} from 'path-value';
+import {IPathOptions, PathInput, resolvePath, validateErrorCode, validateExists} from 'path-value';
 
 export function resolveIfExists(this: any, target: any, path: PathInput, options?: IPathOptions): any {
     const res = resolvePath.call(this, target, path, options);
-    validatePathResult(res);
-    if (!res.exists) {
-        const lastName = JSON.stringify(res.chain[res.chain.length - 1]);
-        throw new Error(`Property ${lastName} doesn't exist.`);
-    }
+    validateErrorCode(res);
+    validateExists(res);
     return res.value;
 }
 ```
 
-You can either implement it your own way, or just use the existing function:
+You can either implement your own validation, or just use the existing function:
 
 ```ts
 import {resolveIfExists} from 'path-value';
