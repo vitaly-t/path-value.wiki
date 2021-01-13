@@ -76,5 +76,5 @@ try {
 }
 ```
 
-[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-exists.ts#L21
-[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-path.ts#L17
+[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L40
+[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
