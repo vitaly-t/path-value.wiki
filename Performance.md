@@ -60,5 +60,5 @@ That's about 7 times faster than with [object-path] library.
 
 Last tested with `path-value` v0.7.1
 
-[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/resolve-path.ts#L17
+[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
 [object-path]:https://github.com/mariocasciaro/object-path
