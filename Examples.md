@@ -56,7 +56,7 @@ const obj = {
 try {
         const value = resolveIfExists(obj, 'first.second');
 } catch(e) {
-    // e = Error: Property "second" doesn't exist.
+    // e = PathExistError: Property "second" doesn't exist.
 }
 ```
 
