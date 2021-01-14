@@ -44,7 +44,7 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 When the last property does not exist, low-level function [resolvePath] sets `exists: false` flag in the returned descriptor.
 
-Function [resolveIfExists] extends validation to throw a detailed error, if `exists` is false:
+Function [resolveIfExists] extends validation to throw a detailed error, if `exists` is `false`:
 
 ```ts
 import {resolveIfExists} from 'path-value';
