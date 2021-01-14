@@ -44,20 +44,7 @@ resolveValue(obj, ['data', 'first.second']); //=> 123
 
 When the last property does not exist, low-level function [resolvePath] sets `exists: false` flag in the returned descriptor.
 
-Function [resolveIfExists] is primarily an example that shows you how flag `exists` can be used:
-
-```ts
-import {IPathOptions, PathInput, resolvePath, validateErrorCode, validateExists} from 'path-value';
-
-export function resolveIfExists(this: any, target: any, path: PathInput, options?: IPathOptions): any {
-    const res = resolvePath.call(this, target, path, options);
-    validateErrorCode(res);
-    validateExists(res);
-    return res.value;
-}
-```
-
-You can either implement your own validation, or just use the existing function:
+Function [resolveIfExists] extends validation to throw a detailed error, if `exists` is false:
 
 ```ts
 import {resolveIfExists} from 'path-value';
