@@ -71,7 +71,7 @@ Function [tokenizePath] is separate from the rest, to avoid performance penalty 
 import {resolveValue, tokenizePath} from 'path-value';
 
 const path = tokenizePath(`first[2].second["text index"]`); // tokenizing verbose path
-//=> ['first', '123', 'second', 'text index']
+//=> ['first', '2', 'second', 'text index']
 
 const target = {
     first: [0, 1, {second: {"text index": 123}}]
