@@ -22,7 +22,9 @@ resolveValue(obj, ['data', '1', 'value']); //=> 'second'
 resolveValue(obj, ['data', 1, 'value']); //=> 'second'
 ```
 
-JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` brings a significant performance penalty, plus creates ambiguities as to recognizing and handling invalid inputs. This library's focus is on simplicity and high [performance](https://github.com/vitaly-t/path-value/wiki/Performance).
+JavaScript evaluates `.0` syntax naturally, so it is very fast, while parsing `[0]` brings a performance penalty, plus ambiguities as to recognizing and handling invalid inputs. This library's focus is on simplicity and high [performance](https://github.com/vitaly-t/path-value/wiki/Performance).
+
+* See also: [Verbose Syntax].
 
 ### Properties with dot in the name
 
@@ -39,6 +41,8 @@ const obj = {
 
 resolveValue(obj, ['data', 'first.second']); //=> 123
 ```
+
+Alternatively, see [Verbose Syntax].
 
 ### Error on missing properties
 
@@ -80,6 +84,7 @@ const target = {
 const value = resolveValue(target, path); //=> 123
 ```
 
+[Verbose Syntax]:https://github.com/vitaly-t/path-value/wiki/Examples#verbose-syntax
 [tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L77
 [resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L40
 [resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
