@@ -67,6 +67,19 @@ All methods in this library work with simple-syntax (tokenized) path only, to of
 If however, you want to use full JavaScript syntax, then you will have to tokenize such path separately.
 Function [tokenizePath] is separate from the rest, to avoid performance penalty that comes with verbose path parsing.
 
+```ts
+import {resolveValue, tokenizePath} from 'path-value';
+
+const path = tokenizePath(`first[2].second["text index"]`); // tokenizing verbose path
+//=> ['first', '123', 'second', 'text index']
+
+const target = {
+    first: [0, 1, {second: {"text index": 123}}]
+};
+
+const value = resolveValue(target, path); //=> 123
+```
+
 [tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L77
 [resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L40
 [resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
