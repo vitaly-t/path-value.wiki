@@ -65,7 +65,7 @@ try {
 All methods in this library work with simple-syntax (tokenized) path only, to offer maximum value-resolution performance.
 
 If however, you want to use full JavaScript syntax, then you will have to tokenize such path separately.
-Function [tokenizePath] supports full JavaScript syntax, and is separate from the rest, to avoid performance penalty that comes with verbose path parsing.
+Function [tokenizePath] supports full JavaScript syntax, and is separate from the rest, to avoid performance penalty from verbose path parsing.
 
 ```ts
 import {resolveValue, tokenizePath} from 'path-value';
