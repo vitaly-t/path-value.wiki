@@ -84,6 +84,9 @@ const target = {
 const value = resolveValue(target, path); //=> 123
 ```
 
+Note that while [tokenizePath] supports complete ES5 JavaScript syntax, it only works correctly when the path is valid,
+because it does not do any syntax validation.
+
 [Verbose Syntax]:https://github.com/vitaly-t/path-value/wiki/Examples#verbose-syntax
 [tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L77
 [resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L40
