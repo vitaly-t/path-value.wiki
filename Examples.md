@@ -66,7 +66,7 @@ try {
 
 ### Verbose Syntax
 
-All methods in this library work with simple-syntax (tokenized) path only, to offer maximum value-resolution performance.
+All methods in this library work with a simple-syntax path only, to offer maximum value-resolution performance.
 
 If however, you want to use full JavaScript syntax, then you will have to tokenize such path separately.
 Function [tokenizePath] supports full JavaScript syntax, and is separate from the rest, to avoid performance penalty from verbose path parsing.
