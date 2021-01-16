@@ -28,7 +28,7 @@ console.log(Date.now() - start); // ~240ms (NodeJS v15)
 
 That's 2 times faster than with [object-path] library.
 
-This figure becomes 3-4 times better still when parameterized with an array, and not a string:
+This figure becomes 3-4 times better still when parameterized with an array of tokens:
 
 <details>
 <summary><b>test with an array</b></summary>
