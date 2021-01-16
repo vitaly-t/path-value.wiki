@@ -58,7 +58,11 @@ That's about 7 times faster than with [object-path] library.
 
 ---
 
-Last tested with `path-value` v0.7.1
+For maximum performance and flexibility, it is best to run `tokenizePath` on the path, to convert it
+into array of tokens, cache it, and then reuse for resolving the value. See [Verbose Syntax].
 
+Last tested with `path-value` v0.9.0
+
+[Verbose Syntax]:https://github.com/vitaly-t/path-value/wiki/Examples#verbose-syntax
 [resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
 [object-path]:https://github.com/mariocasciaro/object-path
