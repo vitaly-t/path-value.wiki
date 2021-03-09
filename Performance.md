@@ -65,7 +65,7 @@ into array of tokens, cache it, and then reuse for resolving the value. See [Ver
 
 Last tested with `path-value` v0.9.0
 
-[tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L77
+[tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parsers.ts#L77
 [Verbose Syntax]:https://github.com/vitaly-t/path-value/wiki/Examples#verbose-syntax
-[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
+[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parsers.ts#L17
 [object-path]:https://github.com/mariocasciaro/object-path
