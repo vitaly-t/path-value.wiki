@@ -89,5 +89,5 @@ because it does not do any syntax validation.
 
 [Verbose Syntax]:https://github.com/vitaly-t/path-value/wiki/Examples#verbose-syntax
 [tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L77
-[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L40
+[resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L37
 [resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
