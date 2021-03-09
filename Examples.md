@@ -88,6 +88,6 @@ Note that while [tokenizePath] supports complete ES5 JavaScript syntax, it only 
 because it does not do any syntax validation.
 
 [Verbose Syntax]:https://github.com/vitaly-t/path-value/wiki/Examples#verbose-syntax
-[tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L77
+[tokenizePath]:https://github.com/vitaly-t/path-value/blob/main/src/parsers.ts#L77
 [resolveIfExists]:https://github.com/vitaly-t/path-value/blob/main/src/resolvers.ts#L37
-[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parser.ts#L17
+[resolvePath]:https://github.com/vitaly-t/path-value/blob/main/src/parsers.ts#L17
